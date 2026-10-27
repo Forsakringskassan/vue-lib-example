@@ -11,24 +11,24 @@ To get up and running quickly:
 
 ## Architecture: Three Layers
 
-We recommend separating Appearance, Logic, and Types into three distinct layers to keep the codebase maintainable. You can find an example component, [`FcCatInfo`](https://github.com/Forsakringskassan/vue-lib-template/blob/main/src/components/guide/cat-info/cat-info.vue), which demonstrates how this structure can be applied in practice:
+We recommend separating Appearance, Logic, and Types into three distinct layers to keep the codebase maintainable. You can find an example component, [`FcCatInfo`](../src/components/cat-info/cat-info.vue), which demonstrates how this structure can be applied in practice:
 
 ### 1. Type Layer
 
-In the example [cat-types.ts](https://github.com/Forsakringskassan/vue-lib-template/blob/main/src/components/guide/cat-info/cat-types.ts), we define _what_ the data is using TypeScript interfaces.
+In the example [cat-types.ts](../src/components/cat-info/cat-types.ts), we define _what_ the data is using TypeScript interfaces.
 
 - **Why?** It ensures that both the logic and the component know exactly which fields (e.g., `name`, `age`) exist.
 
 ### 2. Logic Layer
 
-In the example [cat-info-logic.ts](https://github.com/Forsakringskassan/vue-lib-template/blob/main/src/components/guide/cat-info/cat-info-logic.ts), we create a so-called "composable" (a function that starts with `use...`, e.g., `useCatInfo`).
+In the example [cat-info-logic.ts](../src/components/cat-info/cat-info-logic.ts), we create a so-called "composable" (a function that starts with `use...`, e.g., `useCatInfo`).
 
 - This is where we handle API calls, state (loading, error), and calculations.
 - **Why?** It makes the logic easy to test with Vitest without needing to start a full browser.
 
 ### 3. UI Layer
 
-Refer to [cat-info.vue](https://github.com/Forsakringskassan/vue-lib-template/blob/main/src/components/guide/cat-info/cat-info.vue) for the actual Vue component. This should be "thin".
+Refer to [cat-info.vue](../src/components/cat-info/cat-info.vue) for the actual Vue component. This should be "thin".
 
 - It imports the logic from `useCatInfo`.
 - It uses components from `@fkui/vue` (such as `FCard` or `FLoader`) to follow the design system.
