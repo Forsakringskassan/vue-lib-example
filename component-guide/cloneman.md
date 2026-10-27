@@ -8,7 +8,7 @@ The generated repository is a normal project owned by its team. Cloneman does no
 
 ## What is managed
 
-Files selected by the template are managed centrally. In this template that includes build and lint configuration, Cypress support, documentation infrastructure, and this `project-guide/` directory. A generated repository also receives the template's dependency and script changes according to Cloneman's update rules.
+Files selected by the template are managed centrally. In this template that includes build and lint configuration, Cypress support and documentation infrastructure. A generated repository also receives the template's dependency and script changes according to Cloneman's update rules.
 
 A managed file may be updated when the template is updated. Treat local changes to managed configuration as a deliberate maintenance decision: understand the next template update before diverging from the shared setup.
 

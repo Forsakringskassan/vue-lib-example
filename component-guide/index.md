@@ -1,4 +1,4 @@
-# Component library project guide
+# Component guide
 
 This guide explains how to develop, test, document, and release this Vue component library.
 The documentation in `docs/` describes the library's components, while this guide focuses on the technical aspects of the component library.

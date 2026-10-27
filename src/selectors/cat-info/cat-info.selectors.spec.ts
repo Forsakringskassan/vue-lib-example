@@ -1,12 +1,12 @@
 import { TestPlugin, ValidationPlugin } from "@fkui/vue";
 import { mount } from "@vue/test-utils";
 import { beforeEach, expect, it, vi } from "vitest";
-import { catGetById } from "../../components/guide/cat-info/cat-api";
-import { cats } from "../../components/guide/cat-info/cat-data";
-import FcCatInfo from "../../components/guide/cat-info/cat-info.vue";
+import { catGetById } from "../../components/cat-info/cat-api";
+import { cats } from "../../components/cat-info/cat-data";
+import FcCatInfo from "../../components/cat-info/cat-info.vue";
 import { FcCatInfoSelectors } from "./cat-info.selectors";
 
-vi.mock(import("../../components/guide/cat-info/cat-api"));
+vi.mock(import("../../components/cat-info/cat-api"));
 
 beforeEach(() => {
     vi.mocked(catGetById).mockResolvedValue(cats[0]);

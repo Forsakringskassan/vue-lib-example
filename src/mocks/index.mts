@@ -1,6 +1,6 @@
 import { type Mock } from "@forsakringskassan/apimock-express";
-import guideMocks from "./guide/index.mts";
+import catApiMocks from "./cat-api/index.mts";
 
-const mocks: Mock[] = [...guideMocks];
+const mocks: Mock[] = [...catApiMocks];
 
 export default mocks;
