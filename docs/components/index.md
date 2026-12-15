@@ -1,4 +1,0 @@
----
-title: Komponenter
-layout: article
----
