@@ -1,7 +1,7 @@
 {
   "name": "@forsakringskassan/vue-lib-example",
   "version": "0.0.0",
-  "description": "",
+  "description": "Basic vue-lib-template subcriber verifying updates",
   "keywords": [
     "template",
     "vue",
