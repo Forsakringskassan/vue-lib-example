@@ -1,4 +1,4 @@
-import type { Cat } from "./cat-types.ts";
+import type { Cat } from "./cat-types";
 
 /**
  * Mock cat data for the FcCatInfo

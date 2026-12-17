@@ -1,1 +1,1 @@
-export { FcCatInfo } from "./cat-info";
+export * from "./guide";

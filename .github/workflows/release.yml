@@ -1,0 +1,21 @@
+name: Release
+concurrency: release-${{ github.ref }}
+
+on:
+    workflow_dispatch:
+
+permissions:
+    contents: write
+    issues: write
+    pull-requests: write
+    id-token: write
+
+jobs:
+    release:
+        name: Release
+        # semantic-release preset is read from "release.extends" in package.json
+        uses: Forsakringskassan/.github/.github/workflows/npm-release.yaml@28e041c5b1e7332e63b70e96dff5600562549468 # main
+        with:
+            app-id: ${{ vars.RELEASE_APP_ID }}
+        secrets:
+            app-key: ${{ secrets.RELEASE_APP_KEY }}

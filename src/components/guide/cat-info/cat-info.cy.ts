@@ -1,7 +1,7 @@
 import { FLoaderSelectors } from "@fkui/vue/selectors";
-import { FcCatInfoSelectors } from "../../selectors";
+import { FcCatInfoSelectors } from "../../../selectors/guide/cat-info.selectors";
 import { cats } from "./cat-data";
-import { FcCatInfo } from ".";
+import FcCatInfo from "./cat-info.vue";
 
 describe("FcCatInfo", () => {
     const testCat = cats[0];
